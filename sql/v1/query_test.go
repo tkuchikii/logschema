@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	corev1 "github.com/tkuchiki/logschema/core/v1"
+	corev1 "github.com/tkuchikii/logschema/core/v1"
 )
 
 func TestNewQuery(t *testing.T) {

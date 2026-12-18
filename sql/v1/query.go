@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	corev1 "github.com/tkuchiki/logschema/core/v1"
-	"github.com/tkuchiki/logschema/internal/jsonutil"
+	corev1 "github.com/tkuchikii/logschema/core/v1"
+	"github.com/tkuchikii/logschema/internal/jsonutil"
 )
 
 const (

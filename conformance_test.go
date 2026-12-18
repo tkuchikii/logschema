@@ -9,9 +9,9 @@ import (
 	"testing"
 
 	"github.com/santhosh-tekuri/jsonschema/v6"
-	httpv1 "github.com/tkuchiki/logschema/http/v1"
-	logschemaschema "github.com/tkuchiki/logschema/schema"
-	sqlv1 "github.com/tkuchiki/logschema/sql/v1"
+	httpv1 "github.com/tkuchikii/logschema/http/v1"
+	logschemaschema "github.com/tkuchikii/logschema/schema"
+	sqlv1 "github.com/tkuchikii/logschema/sql/v1"
 )
 
 func TestConformanceFixtures(t *testing.T) {

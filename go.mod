@@ -1,4 +1,4 @@
-module github.com/tkuchiki/logschema
+module github.com/tkuchikii/logschema
 
 go 1.26
 
